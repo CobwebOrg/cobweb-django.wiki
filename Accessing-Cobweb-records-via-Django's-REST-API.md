@@ -1,2 +1,2 @@
-* How admins can configure this service (if necessary)
-* How external users can format their queries (or just link to the Django documentation about this API)
+* How Cobweb site admins can configure this service (if necessary)
+* How external users who want to query/harvest Cobweb records can format their queries (or just link to the Django documentation about this API)
