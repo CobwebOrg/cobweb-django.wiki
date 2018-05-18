@@ -1,1 +1,0 @@
-Details about Docker Swarm configuration go here
