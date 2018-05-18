@@ -1,4 +1,4 @@
-# uWSGI app server
+# uWSGI app server configuration
 
 # Python and Django versions
 
