@@ -1,0 +1,1 @@
+Any custom configuration of the DB -- if none (if it's just the vanilla Django Postgres back-end option), we can probably remove this page.
