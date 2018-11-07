@@ -1,10 +1,7 @@
 # Setting up a development environment
 
-## Requirements
-- [Docker](https://docs.docker.com/install/)
-- [Docker Compose]()
+## Installation with Docker Compose
 
-## Installation
 Untested, but try:
 
 1. Install [Docker](https://docs.docker.com/install/) and [Docker Compose](https://docs.docker.com/compose/install/)
