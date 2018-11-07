@@ -19,4 +19,4 @@ Untested, but try:
     ```
    (The second bit installs language data from [Django-Languages-Plus](https://github.com/cordery/django-languages-plus)
 
-1. ???
+1. `docker-compose up`
