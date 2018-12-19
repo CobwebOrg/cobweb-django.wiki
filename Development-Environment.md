@@ -25,3 +25,5 @@ Untested, but try:
     ```
 
 1. `docker-compose up`
+
+Cobweb should be running at http://127.0.0.1:8000, and the Django admin site at http://127.0.0.1:8000/admin
