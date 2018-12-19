@@ -19,4 +19,10 @@ Untested, but try:
     ```
    (The second bit installs language data from [Django-Languages-Plus](https://github.com/cordery/django-languages-plus)
 
+1. Install node packages:
+(Only needed if you're editing scss / js / jsx files.)
+    ```bash
+    docker-compose run node npm install
+    ```
+
 1. `docker-compose up`
