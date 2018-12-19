@@ -23,7 +23,8 @@ Untested, but try:
     ```bash
     docker-compose run node npm install
     ```
+   Be aware that `docker-compose.yml` is set up to mount a separate docker volume on top of `node_modules`, since it gets quite large and docker's [bind mounts](https://docs.docker.com/storage/bind-mounts/) are slow. Thus, `node_modules` will look empty from your host machine. This is normal, and you should be able to see your node modules by running `docker-compose run node ls node_modules`.
 
 1. `docker-compose up`
 
-Cobweb should be running at http://127.0.0.1:8000, and the Django admin site at http://127.0.0.1:8000/admin
+    Cobweb should be running at http://127.0.0.1:8000, and the Django admin site at http://127.0.0.1:8000/admin 
